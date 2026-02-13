@@ -1,0 +1,239 @@
+MSQR_1_QL_1
+Visit Now
+http://baker.co
+
+MSQR_1_QL_2
+Best Views
+Mountain Hiking
+
+MSQR_1_QL_3
+Filtered
+Coffee Roasted
+
+MSQR_1_QM_1
+Quick Lunch
+http://deli.me
+
+MSQR_1_QM_2
+Morning
+Yoga Classes
+
+MSQR_1_QM_3
+Repair
+http://bike.co
+
+MSQR_1_HL_1
+Fun Day
+Beach Day Surfing
+
+MSQR_1_HL_2
+Code-40
+http://zoo.me
+
+MSQR_1_HL_3
+Taco
+Buy 2 Get 1 Free
+
+MSQR_1_HM_1
+Sale
+Quick Lunch
+
+MSQR_1_HM_2
+Gym
+Morning Class
+
+MSQR_1_HM_3
+Art
+Painting
+
+MSQR_2_QL_1
+Open Saturday
+Farmers Market Fresh
+
+MSQR_2_QL_2
+Exhibition
+Photography Downtown Show
+
+MSQR_2_QL_3
+Getaway Trip
+http://yoga.retreat/mountain
+
+MSQR_2_QM_1
+Italian Food
+Cooking Class Chef
+
+MSQR_2_QM_2
+Car Show
+Vintage Automobiles
+
+MSQR_2_QM_3
+Guitar Tips
+http://music.edu/go
+
+MSQR_2_HL_1
+Classes
+Swimming Kids Safe Teachers
+
+MSQR_2_HL_2
+Open
+Pottery Studio Try Wheel Free
+
+MSQR_2_HL_3
+Games
+http://chess.club/join/now
+
+MSQR_2_HM_1
+Plants
+Garden Center Sale
+
+MSQR_2_HM_2
+Theater
+Play Opening Night
+
+MSQR_2_HM_3
+Baking
+Bakery Workshop
+
+MSQR_3_QL_1
+Open Saturday
+http://adventure.park/zipline/tours
+
+MSQR_3_QL_2
+Tours Daily
+Chocolate Factory See How Made Here
+
+MSQR_3_QL_3
+Course Soon
+http://dive.school/certification/open
+
+MSQR_3_QM_1
+Display
+Antique Book Fair Rare Manuscripts
+
+MSQR_3_QM_2
+Classes
+http://pottery.collective/workshop
+
+MSQR_3_QM_3
+Open Daily
+Indoor Rock Climbing Walls Beginner
+
+MSQR_3_HL_1
+Available
+Laser Tag Arena Birthday Parties Now
+
+MSQR_3_HL_2
+Events
+http://stars.observatory/events/schedule
+
+MSQR_3_HL_3
+Style
+Karate Classes Traditional Japanese
+
+MSQR_3_HM_1
+Products
+Farmers Fresh Eggs
+
+MSQR_3_HM_2
+Challenges
+http://escape.room/go
+
+MSQR_3_HM_3
+Welcome
+Pottery Painting
+
+MSQR_4_QL_1
+Sessions
+http://portrait.studio/booking/packages/family/individual
+
+MSQR_4_QL_2
+Month
+Custom Furniture Building Classes Start Joinery Techniques Now
+
+MSQR_4_QL_3
+Techniques
+http://urban.bees/workshop/safety/equipment/suits/training
+
+MSQR_4_QM_1
+Spring
+Ocean Sailing Certification Programs Begin
+
+MSQR_4_QM_2
+Glass
+http://hot.glass/demonstration/schedule/events
+
+MSQR_4_QM_3
+Marinades
+Smoking Meats Low And Slow Cooking Class
+
+MSQR_4_HL_1
+Provided
+Bird Watching Tours Guided Nature Walks Daily Binoculars
+
+MSQR_4_HL_2
+Sessions
+http://improv.theater/classes/comedy/improvisation
+
+MSQR_4_HL_3
+Prints
+Silk Screening Workshop Print Your Own Designs Custom
+
+MSQR_4_HM_1
+Photography
+Drone Flying Lessons
+
+MSQR_4_HM_2
+Clay
+http://pottery.wheel/go
+
+MSQR_4_HM_3
+Methods
+Kombucha Brewing
+
+MSQR_5_QL_1
+Wilderness Survival Training Fire Shelter Water Navigation
+http://wilderness.survival/bushcraft/training/expedition/weekend/immersion/fire/shelter
+
+MSQR_5_QL_2
+Historic Walking Tour Victorian Architecture Downtown Guides
+Historic Walking Tour Victorian Architecture Downtown District Expert Guides Stories
+
+MSQR_5_QL_3
+Molecular Gastronomy Cooking Workshop Spherification
+http://molecular.gastronomy/cooking/advanced/workshop/techniques/spherification
+
+MSQR_5_QM_1
+Stained Glass Window Design Class Copper Foil Techniques
+Stained Glass Window Design Creation Master Class Traditional Techniques
+
+MSQR_5_QM_2
+Permaculture Design Certificate Sustainable Agriculture
+http://permaculture.institute/design/certificate/intensive/course
+
+MSQR_5_QM_3
+Build Your Own Telescope Mirror
+Grinding Optical Theory Workshop or Grinding Workshop Optical Theory
+
+MSQR_5_HL_1
+Fermentation
+Sourdough Bread Baking Science And Art Combined Starter Cultivation
+
+MSQR_5_HL_2
+Tempering
+http://knife.forging/bladesmithing/course/damascus/steel/knives/heat
+
+MSQR_5_HL_3
+Methods
+Japanese Bonsai Cultivation Advanced Techniques Root Pruning Wiring
+
+MSQR_5_HM_1
+Registration
+Letterpress Printing Vintage Typography Workshop Metal Type
+
+MSQR_5_HM_2
+Hot Air Balloon Certification Course
+http://hot.air.balloon/pilot/training/certification/course
+
+MSQR_5_HM_3
+Display
+Taxidermy Arts Preservation Techniques Course Legal Methods
